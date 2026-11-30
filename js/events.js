@@ -1,95 +1,94 @@
 const EVENTS = [
   {
     city: 'New York, NY', cityId: 'nyc', flag: '🇺🇸', category: 'conference',
-    title: "SBC'24 — Science of Blockchain Conference",
+    title: "SBC'24, Science of Blockchain Conference",
     cover: 'assets/events/sbc24.jpg', color: 'var(--stampc-blue)',
     note: '1,400+ attendees · Columbia University · featured in a16z crypto',
     links: [
-      { label: 'full recording ↗', url: 'https://www.youtube.com/watch?v=pE34qhR-_ZM' },
-      { label: 'a16z crypto feature ↗', url: 'https://a16zcrypto.com/posts/article/science-of-blockchain-conference-24-field-notes/' }
+      { label: 'full recording', url: 'https://www.youtube.com/watch?v=pE34qhR-_ZM' },
+      { label: 'a16z crypto feature', url: 'https://a16zcrypto.com/posts/article/science-of-blockchain-conference-24-field-notes/' }
     ]
   },
   {
     city: 'New York, NY', cityId: 'nyc', flag: '🇺🇸', category: 'launch party',
-    title: 'Interface — OFFICIAL Launch Party',
+    title: 'Interface, OFFICIAL Launch Party',
     cover: 'assets/events/launch-party.jpg', color: 'var(--stampc-blue)',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/tnyqevnx' }]
+    links: [{ label: 'view event', url: 'https://luma.com/tnyqevnx' }]
   },
   {
     city: 'New York, NY', cityId: 'nyc', flag: '🇺🇸', category: 'happy hour',
-    title: 'Interface — AI Startup Office Warming',
+    title: 'Interface, AI Startup Office Warming',
     cover: 'assets/events/office-warming.jpg', color: 'var(--stampc-blue)',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/78xsw6s7' }]
+    links: [{ label: 'view event', url: 'https://luma.com/78xsw6s7' }]
   },
   {
     city: 'Les Diablerets, Switzerland', cityId: 'switzerland', flag: '🇨🇭', category: 'retreat',
     title: 'IC3 Winter Retreat 2024',
     cover: 'assets/events/ic3-retreat.jpg', color: 'var(--stampc-mustard)',
-    note: 'Jan 8–11, 2024 · Eurotel Victoria, Les Diablerets',
-    links: [{ label: 'event page ↗', url: 'https://ic3research.org/2024-01-08-ic3-winter-retreat-2024/' }]
+    note: 'Jan 8 to 11, 2024 · Eurotel Victoria, Les Diablerets',
+    links: [{ label: 'event page', url: 'https://ic3research.org/2024-01-08-ic3-winter-retreat-2024/' }]
   },
   {
     city: 'Shanghai, China', cityId: 'shanghai', flag: '🇨🇳', category: 'meetup',
-    title: 'Proof of Nexus Meetup — Shanghai',
+    title: 'Proof of Nexus Meetup, Shanghai',
     cover: 'assets/events/shanghai-nexus.jpg', color: 'var(--stampc-green)',
     note: 'global city community meetup series',
-    links: [{ label: 'view post ↗', url: 'https://x.com/NexusLabs/status/2019824664449790273' }]
+    links: [{ label: 'view post', url: 'https://x.com/NexusLabs/status/2019824664449790273' }]
   },
   {
     city: 'Denver, CO', cityId: 'denver', flag: '🇺🇸', category: 'side event',
-    title: 'White Paper Reading Club — Deep Dive into ElizaOS w/ Sam Gao (AI16Z)',
+    title: 'White Paper Reading Club, Deep Dive into ElizaOS w/ Sam Gao (AI16Z)',
     cover: 'assets/events/whitepaper-reading.jpg', color: 'var(--stampc-red)',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/e3228vr9' }]
+    links: [{ label: 'view event', url: 'https://luma.com/e3228vr9' }]
   },
   {
     city: 'Denver, CO', cityId: 'denver', flag: '🇺🇸', category: 'cowork/hackathon',
-    title: 'ETHDenver AI Cowork Hub — Build & Pitch AI Agents',
+    title: 'ETHDenver AI Cowork Hub, Build & Pitch AI Agents',
     cover: 'assets/events/ethdenver-cowork.jpg', color: 'var(--stampc-red)',
-    note: 'Feb 23–26, 2025',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/vuqczgxe' }]
+    note: 'Feb 23 to 26, 2025',
+    links: [{ label: 'view event', url: 'https://luma.com/vuqczgxe' }]
   },
   {
     city: 'Chengdu, China', cityId: 'chengdu', flag: '🇨🇳', category: 'meetup',
-    title: 'Proof of Nexus Meetup — Chengdu',
+    title: 'Proof of Nexus Meetup, Chengdu',
     cover: 'assets/events/chengdu-nexus.jpg', color: 'var(--stampc-purple)',
     note: '85+ participants · global city community meetup series',
-    links: [{ label: 'view post ↗', url: 'https://x.com/NexusLabs/status/2018949430058393696' }]
+    links: [{ label: 'view post', url: 'https://x.com/NexusLabs/status/2018949430058393696' }]
   },
   {
     city: 'Bangkok, Thailand', cityId: 'bangkok', flag: '🇹🇭', category: 'meetup',
     title: 'DeFi, PayFi, DeAI, not Decaf',
     cover: 'assets/events/defi-payfi.jpg', color: 'var(--stampc-teal)',
     note: '~399 attendees · Devcon Bangkok · Nov 12, 2024',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/jaoqfh58' }]
+    links: [{ label: 'view event', url: 'https://luma.com/jaoqfh58' }]
   },
   {
     city: 'Shenzhen, China', cityId: 'shenzhen', flag: '🇨🇳', category: 'meetup',
-    title: 'Proof of Nexus Meetup — Shenzhen',
+    title: 'Proof of Nexus Meetup, Shenzhen',
     cover: 'assets/events/shenzhen-nexus.jpg', color: 'var(--stampc-babyblue)',
     note: 'global city community meetup series',
-    links: [{ label: 'view post ↗', url: 'https://x.com/NexusLabs/status/1971316166917501093' }]
+    links: [{ label: 'view post', url: 'https://x.com/NexusLabs/status/1971316166917501093' }]
   },
   {
     city: 'New York, NY', cityId: 'nyc', flag: '🇺🇸', category: 'dinner',
     title: 'Oasis HQ Dinner',
     cover: 'assets/events/oasis-dinner.jpg', color: 'var(--stampc-pink)',
     note: 'Oasis HQ, Columbus Circle · founders, investors & builders',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/xjl8eoqe' }]
+    links: [{ label: 'view event', url: 'https://luma.com/xjl8eoqe' }]
   },
   {
     city: 'New York, NY', cityId: 'nyc', flag: '🇺🇸', category: 'community',
     title: 'Mooncakes & Making 🥮 at Oasis HQ',
     cover: 'assets/events/oasis-mooncakes.jpg', color: 'var(--stampc-mustard)',
-    note: 'Sept 25, 2025 · Mid-Autumn mooncake-making at Oasis HQ',
-    links: [{ label: 'view event ↗', url: 'https://luma.com/patt0b66' }]
+    note: 'Sept 25, 2025 · Mid Autumn mooncake making at Oasis HQ',
+    links: [{ label: 'view event', url: 'https://luma.com/patt0b66' }]
   }
 ];
 
 /*!
- * 3D ring carousel — vanilla-JS port of the OriginKit "Round Carousel"
+ * 3D ring carousel, vanilla-JS port of the OriginKit "Round Carousel"
  * component (auto-rotate + drag-with-inertia on a CSS 3D transform ring).
- * Faces use background-size:cover so every photo — whatever its native
- * size — gets cropped identically to the same card box.
+ * Uniform square frames contain each full poster or photograph.
  */
 const carousel = document.getElementById('roundCarousel');
 const ring = document.getElementById('rcRing');
@@ -97,8 +96,8 @@ const caption = document.getElementById('rcCaption');
 const N = EVENTS.length;
 
 const CONFIG = {
-  imageWidth: 210,
-  imageHeight: 280,
+  imageWidth: window.matchMedia("(max-width: 600px)").matches ? 250 : 310,
+  imageHeight: window.matchMedia("(max-width: 600px)").matches ? 250 : 310,
   spacing: 3,
   speed: 2,        // auto-rotate speed (matches the OriginKit "speed" prop)
   direction: 'right',
@@ -115,6 +114,7 @@ const degPerSec = CONFIG.speed * 6 * (CONFIG.direction === 'left' ? -1 : 1);
 
 ring.style.width = CONFIG.imageWidth + 'px';
 ring.style.height = CONFIG.imageHeight + 'px';
+ring.style.setProperty('--event-size', CONFIG.imageWidth + 'px');
 document.querySelector('.rc-stage').style.transform = `rotateX(${CONFIG.tilt}deg)`;
 
 ring.innerHTML = EVENTS.map((e, i) => `
@@ -181,7 +181,7 @@ requestAnimationFrame(draw);
 
 // ---- drag-to-spin, with inertia on release ----
 carousel.addEventListener('pointerdown', (e) => {
-  // state first — if setPointerCapture ever throws, the drag should still start
+  // state first, if setPointerCapture ever throws, the drag should still start
   dragging = true;
   dragMoved = false;
   dragX = e.clientX;
@@ -198,7 +198,7 @@ carousel.addEventListener('pointermove', (e) => {
   const k = 0.3 * CONFIG.sensitivity;
   rotY += dx * k;
   vel = dx * k * 60;
-  // don't wait on the rAF loop to reflect this — a throttled/backgrounded
+  // don't wait on the rAF loop to reflect this, a throttled/backgrounded
   // tab can stall it, and a drag should always feel immediately responsive
   apply();
 });

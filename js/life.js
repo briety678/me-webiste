@@ -3,20 +3,47 @@ const foodModal = document.getElementById('foodModal');
 
 if (foodTrigger && foodModal) {
   const openModal = () => {
+    foodModal.inert = false;
+    foodTrigger.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('food-dialog-open');
     foodModal.classList.add('is-open');
     foodModal.setAttribute('aria-hidden', 'false');
+    foodModal.querySelector('.food-modal-close').focus();
   };
   const closeModal = () => {
     foodModal.classList.remove('is-open');
     foodModal.setAttribute('aria-hidden', 'true');
+    foodModal.inert = true;
+    document.body.classList.remove('food-dialog-open');
+    foodTrigger.setAttribute('aria-expanded', 'false');
+    foodTrigger.focus({ preventScroll: true });
   };
 
   foodTrigger.addEventListener('click', openModal);
+  foodTrigger.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' '){
+      event.preventDefault();
+      openModal();
+    }
+  });
+  foodModal.addEventListener('keydown', event => {
+    if (event.key !== 'Tab') return;
+    const focusable = [...foodModal.querySelectorAll('button, a[href]')];
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first){
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last){
+      event.preventDefault();
+      first.focus();
+    }
+  });
   foodModal.querySelectorAll('[data-food-close]').forEach(el => {
     el.addEventListener('click', closeModal);
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
+    if (e.key === 'Escape' && foodModal.classList.contains('is-open')) closeModal();
   });
 }
 

@@ -9,6 +9,7 @@ const INTRO_PHOTO = 'assets/life/photo-1.jpg';
 
 function markup(){
   return `
+    <div class="intro-composition">
     <div class="intro-card intro-card--airdrop">
       <div class="intro-airdrop-top">
         <div class="intro-airdrop-title">BriDrop</div>
@@ -20,7 +21,8 @@ function markup(){
         <button class="intro-link intro-link--bold" data-action="accept" type="button">Accept</button>
       </div>
     </div>
-    <div class="intro-credit">with thanks to Apple's AirDrop for the inspo — no affiliation, just a fan 🩷</div>
+    <div class="intro-credit">with thanks to Apple's AirDrop for the inspo, no affiliation, just a fan 🩷</div>
+    </div>
   `;
 }
 
@@ -36,7 +38,10 @@ function enter(overlay){
   }
   overlay.classList.add('intro-exit');
   document.body.classList.remove('intro-locked');
-  setTimeout(() => overlay.remove(), 550);
+  setTimeout(() => {
+    overlay.remove();
+    window.dispatchEvent(new Event('bria:intro-complete'));
+  }, 550);
 }
 
 function wire(overlay){

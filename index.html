@@ -3,17 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bria Han — Growth &amp; GTM Marketer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Caveat:wght@500;600;700&amp;family=Josefin+Sans:wght@300;400;500;600;700&amp;family=Permanent+Marker&amp;family=Mrs+Saint+Delafield&amp;display=block">
+
+<title>Little Corner of the Internet</title>
 <meta name="description" content="Bria Han — growth marketing lead scaling AI and Web3 startups from zero to launch.">
-<link rel="stylesheet" href="css/style.css?v=1788389389">
-<link rel="stylesheet" href="css/home.css?v=1788394858">
-<link rel="stylesheet" href="css/intro.css?v=1789434597">
+<link rel="stylesheet" href="css/style.css?v=smaller-outer-margins">
+<link rel="stylesheet" href="css/home.css?v=larger-desk-objects">
+<link rel="stylesheet" href="css/intro.css?v=credit-next-to-card">
 </head>
-<body>
+<body class="design-refined">
 
 <nav class="site-nav">
 <div class="nav-inner">
-  <a href="index.html" class="logo">bria<span>.han</span></a>
+  <a href="index.html" class="logo" aria-label="Bria Han home"><span class="bria-header-silver" role="img" aria-label="B with a pink bow"></span></a>
+    <div class="header-objects" aria-label="A few of Bria’s favorite things">
+      <span class="header-object header-polish" role="img" aria-label="Pink nail polish"></span>
+      <span class="header-object header-boba" role="img" aria-label="Pink bubble tea"></span>
+      <span class="header-object header-glasses" role="img" aria-label="Pink glasses"></span>
+    </div>
   <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰ menu</button>
   <ul class="nav-links">
     <li><a href="index.html" class="active">home</a></li>
@@ -45,53 +54,54 @@
           <span class="hand-hint">everything on this desk is clickable</span>
         </div>
 
-        <!-- Real photo → Career / Professional -->
-        <a class="flatlay-item pos-1" href="career.html" aria-label="Professional / Career" data-drag data-sound="assets/sounds/professional-sound.mp3" style="--delay:0ms">
+        <!-- Real photo Career / Professional -->
+        <a class="flatlay-item pos-1" href="career.html" aria-label="Professional / Career" data-drag data-sound="assets/sounds/professional-sound.mp3">
           <span class="obj-photo-frame">
-            <img src="assets/professional-4.jpg" alt="" draggable="false">
+            <img src="assets/professional-cutout.png" alt="" draggable="false">
             <span class="steam" aria-hidden="true">
               <span class="steam-wisp"></span>
               <span class="steam-wisp"></span>
               <span class="steam-wisp"></span>
             </span>
           </span>
-          <span class="obj-caption">Professional<small>career, stamped page by page</small></span>
+          <span class="obj-caption"><span class="obj-label">Professional</span><small>career, stamped page by page</small></span>
         </a>
 
-        <!-- Real photo → Events -->
-        <a class="flatlay-item pos-2" href="events.html" aria-label="Events" data-drag style="--delay:90ms">
+        <!-- Real photo Events -->
+        <a class="flatlay-item pos-2" href="events.html" aria-label="Events" data-drag>
           <span class="obj-photo-frame">
             <img src="assets/travel.png" alt="" draggable="false">
           </span>
-          <span class="obj-caption">Events<small>on the ground, city to city</small></span>
+          <span class="obj-caption"><span class="obj-label">Events</span><small>on the ground, city to city</small></span>
         </a>
 
-        <!-- Camera + real video playing on its screen → Socials -->
-        <a class="flatlay-item pos-3 obj-camera" href="socials.html" aria-label="Socials" data-drag data-sound="assets/sounds/socials-shutter.mp3" style="--delay:180ms">
+        <!-- Camera + real video playing on its screen Socials -->
+        <a class="flatlay-item pos-3 obj-camera" href="socials.html" aria-label="Socials" data-drag data-sound="assets/sounds/socials-shutter.mp3">
           <div class="camera-frame">
             <img src="assets/camera-icon.png" alt="" draggable="false">
             <video class="camera-screen" src="assets/life/video-1.mp4" autoplay muted loop playsinline></video>
           </div>
-          <span class="obj-caption">Socials<small>say hi / find me elsewhere</small></span>
+          <span class="obj-caption"><span class="obj-label">Socials</span><small>say hi / find me elsewhere</small></span>
         </a>
 
-        <!-- Real photo → Projects -->
-        <a class="flatlay-item pos-4" href="projects.html" aria-label="Projects" data-drag data-sound="assets/sounds/typing.wav" style="--delay:270ms">
+        <!-- Real photo Projects -->
+        <a class="flatlay-item pos-4" href="projects.html" aria-label="Projects" data-drag data-sound="assets/sounds/typing.wav">
           <span class="obj-photo-frame">
-            <img src="assets/professional-3.jpg" alt="" draggable="false">
+            <img src="assets/projects-cutout.png" alt="" draggable="false">
           </span>
-          <span class="obj-caption">Projects<small>content, gtm, marketing — startups &amp; tech</small></span>
+          <span class="obj-caption"><span class="obj-label">Projects</span><small>content, gtm, marketing , startups &amp; tech</small></span>
         </a>
 
-        <!-- ID-badge card, with a real photo → about me -->
-        <a class="flatlay-item pos-5 obj-contactcard" href="life.html" aria-label="About Me" data-drag style="--delay:360ms">
+        <!-- ID-badge card, with a real photo about me -->
+        <a class="flatlay-item pos-5 obj-contactcard" href="life.html" aria-label="About Me" data-drag>
           <div class="contact-card">
-            <div class="contact-card-clip"></div>
-            <div class="contact-card-title">Welcome<span>*</span></div>
+            <div class="contact-card-clip" aria-hidden="true"></div>
+            <div class="contact-card-insert">
+            <div class="contact-card-title">Creator<span>*</span></div>
             <div class="contact-card-photo">
               <img src="assets/life/photo-professional.jpg" alt="" draggable="false">
-              <span class="contact-doodle contact-doodle--star" aria-hidden="true">★</span>
-              <span class="contact-doodle contact-doodle--heart" aria-hidden="true">♥</span>
+              <span class="contact-doodle contact-doodle--star" aria-hidden="true">☆</span>
+              <span class="contact-doodle contact-doodle--heart" aria-hidden="true">♡</span>
             </div>
             <div class="contact-card-fields">
               <div class="contact-field"><span class="label">name</span><span class="val val--hand">Bria Han</span></div>
@@ -99,12 +109,13 @@
               <div class="contact-field"><span class="label">field</span><span class="val val--hand">Tech · Creative · Community</span></div>
             </div>
             <div class="contact-card-note">the holder of this card is worth a hello.</div>
+            </div>
           </div>
-          <span class="obj-caption">About Bria<small>meet the person behind the desk</small></span>
+          <span class="obj-caption"><span class="obj-label">About Bria</span><small>meet the person behind the desk</small></span>
         </a>
 
         <!-- Real Spotify embed — plays in place, never leaves the site -->
-        <div class="flatlay-item pos-6 obj-music" data-drag style="--delay:450ms">
+        <div class="flatlay-item pos-6 obj-music" data-drag>
           <div class="music-stack">
             <img class="vinyl-disc" src="assets/vinyl-icon.jpg" alt="" draggable="false">
             <iframe
@@ -114,7 +125,7 @@
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy" title="Currently playing on Spotify"></iframe>
           </div>
-          <span class="obj-caption">Now Playing<small>stay with me — bonnytown</small></span>
+          <span class="obj-caption">Now Playing<small>stay with me , bonnytown</small></span>
         </div>
 
       </div>
@@ -124,17 +135,19 @@
 
 <footer class="site-footer" id="contact">
   <div class="footer-inner">
+    <a class="bria-signature" href="index.html" aria-label="Bria Han — home"><img src="assets/bria-wordmark.png" alt="bria"></a>
     <div class="footer-links">
       <a href="mailto:briahan12@gmail.com">email</a>
-      <a href="https://www.linkedin.com/in/jia-bria-h-29113a12a/" target="_blank" rel="noopener">linkedin ↗</a>
-      <a href="https://x.com/briwhoze" target="_blank" rel="noopener">x / twitter ↗</a>
-      <a href="https://xhslink.cn/m/ABX12x1BnRb" target="_blank" rel="noopener">rednote ↗</a>
+      <a href="https://www.instagram.com/briasbobashop/" target="_blank" rel="noopener">instagram</a>
+      <a href="https://www.linkedin.com/in/jia-bria-h-29113a12a/" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://x.com/briwhoze" target="_blank" rel="noopener">x / twitter</a>
+      <a href="https://xhslink.cn/m/ABX12x1BnRb" target="_blank" rel="noopener">rednote</a>
     </div>
-    <a class="footer-cta" href="mailto:briahan12@gmail.com">let's talk ✉</a>
   </div>
 </footer>
 
-<script src="js/main.js?v=1788389389"></script>
-<script src="js/intro.js?v=1789434597"></script>
+<script src="js/main.js?v=compact-desk-drag"></script>
+<script src="js/intro.js?v=bead-entry"></script>
+<script src="js/desk-entry.js?v=slower-beads"></script>
 </body>
 </html>

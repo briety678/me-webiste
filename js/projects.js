@@ -1,4 +1,4 @@
-/* Projects — rendered from data, same pattern as the career page's ROLES
+/* Projects, rendered from data, same pattern as the career page's ROLES
    array. Add/remove a project by editing this list; the folder markup,
    filter wiring, and case-study panel are all generated from it. */
 
@@ -17,7 +17,7 @@ const PROJECTS = [
     ],
     caseStudy: {
       problem: 'IC3 needed a consistent editorial voice across newsletters, blog posts, and video content to stay credible with a technical academic + industry audience.',
-      strategy: 'Own the full content calendar instead of treating it as an afterthought — writing, editing, and producing across every format the audience actually reads or watches.',
+      strategy: 'Own the full content calendar instead of treating it as an afterthought, writing, editing, and producing across every format the audience actually reads or watches.',
       execution: "Wrote and edited monthly newsletters and blog posts, ran social content, and produced developer video clips for The Defiant's DYOR YouTube podcast series.",
       result: "A steady editorial cadence that fed directly into SBC'24's 1,067 newsletter signups and 116K+ X impressions."
     }
@@ -36,17 +36,17 @@ const PROJECTS = [
     ],
     caseStudy: {
       problem: "Nexus's Discord had strong early traction but no real structure: no clear norms, channel architecture, or programs to keep members engaged as the community scaled.",
-      strategy: 'Rebuild the community from the ground up: restructure the server, set the norms, and layer in always-on programming instead of one-off campaigns.',
+      strategy: 'Rebuild the community from the ground up: restructure the server, set the norms, and layer in always on programming instead of one off campaigns.',
       execution: 'Restructured Discord from scratch, including channel architecture and community norms; launched gamified campaigns; ran AMAs, livestreams, and community calls with product and engineering; and handled community feedback and support day to day.',
       result: 'Scaled the community to 230K members in a year, one of the largest Discord servers in web3, and generated 2.3M+ social engagements and 170K+ new X followers along the way.'
     },
-    extraLink: { href: 'https://discord.gg/ad3dYM7dd', text: 'join the Discord ↗' }
+    extraLink: { href: 'https://discord.gg/ad3dYM7dd', text: 'join the Discord' }
   },
   {
     filter: 'launch',
     tone: 'blue',
     category: 'product launch',
-    title: 'Launching an AI sim-city style game with zero ad spend',
+    title: 'Launching an AI sim city style game with zero ad spend',
     org: 'Interface (YC S25)',
     role: 'Head of Growth',
     stat: '1,000+ people reached',
@@ -55,29 +55,29 @@ const PROJECTS = [
       { note: 'gave a talk at Harvard XR Conference' }
     ],
     caseStudy: {
-      problem: 'Interface needed to launch an AI visual simulation game (gaussian splatting + 3D rendering, sim-city style) in a crowded consumer AI space with zero brand awareness and no hiring pipeline.',
-      strategy: 'Lead with community and credibility — get the product in front of the right rooms before paid channels, and turn events into a recruiting funnel at the same time.',
+      problem: 'Interface needed to launch an AI visual simulation game (gaussian splatting + 3D rendering, sim city style) in a crowded consumer AI space with zero brand awareness and no hiring pipeline.',
+      strategy: 'Lead with community and credibility, get the product in front of the right rooms before paid channels, and turn events into a recruiting funnel at the same time.',
       execution: 'Ran 2 NYC AI community events, gave a presentation at Harvard XR Conference, and built direct partnerships with tech@NYU and NYC AI meetup organizers.',
       result: '1,000+ attendees reached, inbound interest driven via targeted PR, and a live hiring pipeline through local tech communities.'
     },
-    extraLink: { href: 'events.html?city=nyc', text: 'see the field events on the map ↗' }
+    extraLink: { href: 'events.html?city=nyc', text: 'see the field events on the map' }
   },
   {
     filter: 'founder',
     tone: 'pink',
-    category: '0→1 · founder',
+    category: '0 to 1 · founder',
     title: 'Bootstrapping an EdTech startup at Harvard iLab',
     org: 'Rimor Education',
-    role: 'Co-founder & CEO',
+    role: 'Co founder & CEO',
     stat: 'B2B partnership secured',
     papers: [
       { num: 'B2B', label: 'partnership secured' },
       { note: 'founded the first consulting club at HGSE' }
     ],
     caseStudy: {
-      problem: 'Founded from zero — no product, no users, no go-to-market playbook.',
+      problem: 'Founded from zero, no product, no users, no go to market playbook.',
       strategy: 'Ship a tutoring product fast, then grow through B2B partnerships instead of pure consumer acquisition.',
-      execution: 'Built and launched an online tutoring product inside Harvard Innovation Labs; ran growth strategy and day-to-day execution as co-founder.',
+      execution: 'Built and launched an online tutoring product inside Harvard Innovation Labs; ran growth strategy and day to day execution as co founder.',
       result: 'Launched the product, secured a B2B tutoring partnership in Korea, and founded the first consulting club at HGSE.'
     }
   }
@@ -97,7 +97,7 @@ function projectHTML(p, i){
   return `
     <div class="project-card" data-filter="${p.filter}">
       <div class="pfolder" data-tone="${p.tone}" tabindex="0" role="button"
-           aria-label="${p.title} — read the case study">
+           aria-label="${p.title}, read the case study">
         <div class="pfolder-shadow" aria-hidden="true"></div>
         <div class="pfolder-tab"><span class="pfolder-tab-label">${p.category}</span></div>
         <div class="pfolder-back"></div>
@@ -108,7 +108,7 @@ function projectHTML(p, i){
           <h3 class="pfolder-title">${p.title}</h3>
           <div class="pfolder-meta">${p.org} · ${p.role}</div>
           <div class="pfolder-stat">${p.stat}</div>
-          <button class="pfolder-link" type="button">read the case study →</button>
+          <button class="pfolder-link" type="button">read the case study</button>
         </div>
       </div>
       <div class="pfolder-case" id="case-${i}">
@@ -124,7 +124,7 @@ function projectHTML(p, i){
   `;
 }
 
-/* Carousel — one project front-and-center at a time, rotating through on
+/* Carousel, one project front-and-center at a time, rotating through on
    arrows / dots / a slow autoplay. Filtering narrows which indices the
    carousel cycles through rather than hiding cards in a grid. */
 

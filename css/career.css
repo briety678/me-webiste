@@ -600,3 +600,64 @@
 }
 .visa-page.turn-face--back,
 .visa-page.turn-face--revealed{ background-color: #e4edf3; }
+
+/* A loose handwritten signature with a pen-drawn heart. */
+.pid-sig-script{
+  display: inline-block;
+  position: relative;
+  padding: 0 22px 9px 2px;
+  font-family: var(--font-hand);
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -.045em;
+  line-height: 1;
+  transform: rotate(-6deg);
+  color: #344878;
+}
+.pid-sig-script::before{
+  content: '';
+  position: absolute;
+  left: 6px;
+  right: 12px;
+  bottom: 2px;
+  height: 7px;
+  border-bottom: 1.5px solid currentColor;
+  border-radius: 0 0 55% 40%;
+  transform: rotate(-3deg);
+}
+.pid-sig-script::after{
+  content: '♡';
+  position: absolute;
+  right: 0;
+  top: -5px;
+  font-family: var(--font-hand);
+  font-size: 25px;
+  transform: rotate(16deg);
+}
+
+/* Company marks printed directly on the page, without stamp outlines. */
+.career-mark{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 230px;
+  margin-bottom: 8px;
+  color: #344e64;
+  text-align: center;
+}
+.career-mark .stamp-logo{
+  width: auto;
+  max-width: 140px;
+  max-height: 95px;
+  margin: 0;
+  object-fit: contain;
+  filter: none;
+}
+.career-mark .stamp-logo-pair img{ max-width: 64px; max-height: 44px; }
+.career-mark .stamp-title{
+  font: 600 18px/1.3 'Josefin Sans', sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+}

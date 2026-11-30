@@ -271,3 +271,48 @@
 @media (max-width: 560px){
   .food-row{ grid-template-columns: 1fr; gap: 3px; }
 }
+
+.polaroid-caption{
+  font-size: 22px;
+  line-height: 1.15;
+  color: #49363e;
+  padding-top: 10px;
+}
+#foodTrigger .polaroid-caption{
+  font-size: 24px;
+  color: #884561;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#foodTrigger:focus-visible{ outline: 2px solid #884561; outline-offset: 5px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference){
+  #foodTrigger:not(.is-dragging):is(:hover, :focus-visible){
+    transform: rotate(-2deg) translateY(-6px);
+    box-shadow: 0 20px 28px #3a292835;
+  }
+}
+@media (prefers-reduced-motion: no-preference){
+  #foodTrigger{ animation: food-invitation 1.4s ease-in-out 2; animation-delay: 1s; }
+  @keyframes food-invitation{
+    0%, 100%{ transform: rotate(-4deg); }
+    50%{ transform: rotate(-1deg) translateY(-5px); }
+  }
+}
+.food-val a{
+  display: inline-block;
+  color: #884561;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-block: 4px;
+}
+.food-val a:hover{ color: #542438; }
+body.food-dialog-open{ overflow: hidden; }
+@media (prefers-reduced-motion: reduce){
+  .food-modal, .food-modal-card{ transition: none; }
+}
+
+#foodTrigger{ cursor: grab; }
+#foodTrigger.is-dragging{
+  animation: none;
+  cursor: grabbing;
+}

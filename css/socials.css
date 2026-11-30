@@ -56,3 +56,20 @@
   .icon-grid{ gap: 40px 24px; }
   .icon-card{ width: 42%; }
 }
+
+.icon-card[aria-label="Instagram"] .icon-photo,
+.icon-card[aria-label="RedNote"] .icon-photo{
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(2px 6px 6px #4d293326);
+}
+.icon-card[aria-label="Instagram"]:hover .icon-photo,
+.icon-card[aria-label="RedNote"]:hover .icon-photo{ box-shadow: none; }
+
+/* Crop the exterior white corners of the round LinkedIn badge. */
+.icon-card[aria-label="LinkedIn"] .icon-photo{
+  clip-path: circle(49% at 50% 50%);
+  border-radius: 50%;
+  box-shadow: none;
+}
+.icon-card[aria-label="LinkedIn"]:hover .icon-photo{ box-shadow: none; }

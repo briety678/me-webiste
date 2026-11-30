@@ -133,3 +133,8 @@
 .link-group .pc-event-list a{
   font-size: 13.5px;
 }
+
+
+/* Both collections occupy the full available width. */
+.link-groups{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 800px){ .link-groups{ grid-template-columns: 1fr; } }

@@ -50,6 +50,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const container = el.offsetParent;
         const elRect = el.getBoundingClientRect();
         const containerRect = container.getBoundingClientRect();
+        // Lift a desktop grid item onto the same canvas before dragging.
+        if (container.id === 'flatlayCanvas' && getComputedStyle(container).display === 'grid'){
+          el.style.width = elRect.width + 'px';
+          el.style.gridArea = 'auto';
+          el.style.position = 'absolute';
+        }
         startLeft = elRect.left - containerRect.left;
         startTop = elRect.top - containerRect.top;
         el.style.left = `${startLeft}px`;

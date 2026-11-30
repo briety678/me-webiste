@@ -3,16 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Me — Bria Han</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Caveat:wght@500;600;700&amp;family=Josefin+Sans:wght@300;400;500;600;700&amp;family=Permanent+Marker&amp;family=Mrs+Saint+Delafield&amp;display=block">
+
+<title>About Me</title>
 <meta name="description" content="Outside the resume: places I've lived, languages I speak, and what I do for fun.">
-<link rel="stylesheet" href="css/style.css?v=shared-paper">
-<link rel="stylesheet" href="css/life.css?v=pink-textured-original">
+<link rel="stylesheet" href="css/style.css?v=smaller-outer-margins">
+<link rel="stylesheet" href="css/life.css?v=draggable-food-photo">
 </head>
-<body>
+<body class="design-refined">
 
 <nav class="site-nav">
 <div class="nav-inner">
-  <a href="index.html" class="logo">bria<span>.han</span></a>
+  <a href="index.html" class="logo" aria-label="Bria Han home"><span class="bria-header-silver" role="img" aria-label="B with a pink bow"></span></a>
+    <div class="header-objects" aria-label="A few of Bria’s favorite things">
+      <span class="header-object header-polish" role="img" aria-label="Pink nail polish"></span>
+      <span class="header-object header-boba" role="img" aria-label="Pink bubble tea"></span>
+      <span class="header-object header-glasses" role="img" aria-label="Pink glasses"></span>
+    </div>
   <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰ menu</button>
   <ul class="nav-links">
     <li><a href="index.html">home</a></li>
@@ -29,7 +38,7 @@
     <div class="wrap">
       <div class="about-hero" data-reveal>
         <h1>Hi, my name is Bria.</h1>
-        <span class="hand">pronounced BREE-ah, born in China, raised across a few more places</span>
+        <span class="hand">pronounced BREE ah, born in China, raised across a few more places</span>
       </div>
 
       <div class="about-story-wrap" data-reveal>
@@ -45,9 +54,9 @@
           <div class="polaroid-photo"><img src="assets/life/butter-flour.jpg" alt=""></div>
           <div class="polaroid-caption">my excellent use of butter and flour</div>
         </div>
-        <div class="polaroid pol-4" data-drag id="foodTrigger">
+        <div class="polaroid pol-4" data-drag id="foodTrigger" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="foodModal" aria-expanded="false">
           <div class="polaroid-photo"><img src="assets/pasta-icon.jpg" alt=""></div>
-          <div class="polaroid-caption">click to see bria's nyc food recs</div>
+          <div class="polaroid-caption">bria's nyc food recs</div>
         </div>
 
         <div class="letter-wrap" id="letterWrap">
@@ -60,17 +69,17 @@
             <span class="letter-doodle letter-doodle--flower">✿</span>
             <span class="letter-doodle letter-doodle--sparkle">✦</span>
             <div class="about-story">
-          <p class="story-lead">Hi, I'm Bria. Pronounced BREE-ah. Born in China, raised in various places, currently delighting in NYC.</p>
+          <p class="story-lead">Hi, I'm Bria. Pronounced BREE ah. Born in China, raised in various places, currently delighting in NYC.</p>
 
           <p>You may know me as the mysterious gorg girl on <a href="https://x.com/briwhoze" target="_blank" rel="noopener">tech Twitter</a>. You may not know me at all. Either way, hi and welcome!</p>
 
-          <p>I built this little corner of the internet because I wanted somewhere that felt like me, and less like a LinkedIn profile or resume. I started posting online in 2021. These days I talk about tech, life, girlie things, travel, and whatever else has my attention that week. This space is still evolving. Maybe it becomes a portfolio. Maybe a travel diary. Maybe a creative playground. Honestly? Probably all three. I've been quieter than I'd like lately, and vibe-coding this space is me pushing myself back into creative expression.</p>
+          <p>I built this little corner of the internet because I wanted somewhere that felt like me, and less like a LinkedIn profile or resume. I started posting online in 2021. These days I talk about tech, life, girlie things, travel, and whatever else has my attention that week. This space is still evolving. Maybe it becomes a portfolio. Maybe a travel diary. Maybe a creative playground. Honestly? Probably all three. I've been quieter than I'd like lately, and vibe coding this space is me pushing myself back into creative expression.</p>
 
           <p>The short version: I grew up in China, studied in the UK and US, started an education company, and eventually landed in NYC building communities and growing startups across AI and crypto. I love being early. I love figuring things out without a playbook. Give me a blank page and a vague idea, and I'm thrilled.</p>
 
           <p>Curiosity and a brave heart have carried me through education, policy, startups, community, and marketing, plus many places in the ongoing pursuit of culture and good food (🇨🇳 🇯🇵 🇰🇷 🇩🇪 🇦🇹 🇧🇪 🇫🇷 🇨🇿 🇵🇹 🇨🇭 🇻🇳 🇲🇲 🇸🇬 🇲🇨 🇹🇭 🇳🇱 🇪🇸 🇮🇹 🇭🇰). When I'm not working, you'll find me traveling, hunting down restaurants, visiting museums, watching live shows, baking madeleines at genuinely unreasonable hours, or happily disappearing into my own little creative world.</p>
 
-          <p>Education is the one thing I keep coming back to. Growing up in a less developed part of China and eventually making it to Harvard made me very aware of how much access, mentorship, and resilience can change someone's trajectory. So I've tutored students in rural China, worked on education research and policy, and co-authored a chapter on the future of education. My first startup was in education, too. And I hope to keep giving back to the communities that raised me.</p>
+          <p>Education is the one thing I keep coming back to. Growing up in a less developed part of China and eventually making it to Harvard made me very aware of how much access, mentorship, and resilience can change someone's trajectory. So I've tutored students in rural China, worked on education research and policy, and co authored a chapter on the future of education. My first startup was in education, too. And I hope to keep giving back to the communities that raised me.</p>
 
           <p>I'm also an introvert, which tends to surprise people because I'm somehow always organizing the dinner, hosting the event, or connecting 100 people in a room. I contain multitudes. Anyway, if something here resonates (a collaboration idea, a book recommendation, a restaurant i should try in your city, an event collab idea, or even a new job opportunity) please reach out. my DMs are open. Thank you for reading through my random thoughts :) 🌱</p>
             </div>
@@ -78,27 +87,27 @@
         </div>
       </div>
 
-      <div class="food-modal" id="foodModal" aria-hidden="true">
+      <div class="food-modal" id="foodModal" role="dialog" aria-modal="true" aria-labelledby="foodTitle" aria-hidden="true" inert>
         <div class="food-modal-backdrop" data-food-close></div>
         <div class="food-modal-card">
           <button class="food-modal-close" data-food-close aria-label="Close">×</button>
           <div class="label">easter egg · unlocked</div>
-          <h3>bria's nyc food recs 🍝</h3>
+          <h3 id="foodTitle">bria's nyc food recs 🍝</h3>
           <div class="food-list">
-            <div class="food-row"><span class="food-cat">bagel</span><span class="food-val">Apollo Bagel / Best Bagel</span></div>
-            <div class="food-row"><span class="food-cat">burger</span><span class="food-val">7th Street Smash Burger (only in New York)</span></div>
-            <div class="food-row"><span class="food-cat">brunch</span><span class="food-val">Ruby's / Golden Diner (best pancakes on earth)</span></div>
-            <div class="food-row"><span class="food-cat">pizza</span><span class="food-val">L'Industrie Pizzeria / Mama's Too</span></div>
-            <div class="food-row"><span class="food-cat">mexican</span><span class="food-val">Santo Taco</span></div>
-            <div class="food-row"><span class="food-cat">tapas</span><span class="food-val">Tomiño Taberna Gallega (so good)</span></div>
-            <div class="food-row"><span class="food-cat">thai</span><span class="food-val">Thai Diner, Chalong, Up Thai</span></div>
-            <div class="food-row"><span class="food-cat">korean</span><span class="food-val">Seoul Salon, Cho Dang Gol, JuDam</span></div>
-            <div class="food-row"><span class="food-cat">japanese</span><span class="food-val">Nonono, Koban, Hanaya Omakase, Kimura</span></div>
-            <div class="food-row"><span class="food-cat">chinese/canto</span><span class="food-val">Sichuan Mountain House, Pine's, Congee Village, Mei Lai Wah (pineapple char siu bao)</span></div>
-            <div class="food-row"><span class="food-cat">street food/halal</span><span class="food-val">Adel's, or Halal Guys if Adel's line is too long</span></div>
-            <div class="food-row"><span class="food-cat">bakery</span><span class="food-val">La Cabra, Bibble &amp; Sip, Paloma Bakery / Tall Poppy</span></div>
-            <div class="food-row"><span class="food-cat">froyo</span><span class="food-val">Myka, Mimi's, Birdies</span></div>
-            <div class="food-row"><span class="food-cat">gelato</span><span class="food-val">Caffe Panna</span></div>
+            <div class="food-row"><span class="food-cat">bagel</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Apollo%20Bagel%20New%20York%20NYC" target="_blank" rel="noopener">Apollo Bagel</a> / <a href="https://www.google.com/maps/search/?api=1&amp;query=Best%20Bagel%20New%20York%20NYC" target="_blank" rel="noopener">Best Bagel</a></span></div>
+            <div class="food-row"><span class="food-cat">burger</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=7th%20Street%20Smash%20Burger%20New%20York%20NYC" target="_blank" rel="noopener">7th Street Smash Burger</a> (only in New York)</span></div>
+            <div class="food-row"><span class="food-cat">brunch</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Ruby%27s%20New%20York%20NYC" target="_blank" rel="noopener">Ruby's</a> / <a href="https://www.google.com/maps/search/?api=1&amp;query=Golden%20Diner%20New%20York%20NYC" target="_blank" rel="noopener">Golden Diner</a> (best pancakes on earth)</span></div>
+            <div class="food-row"><span class="food-cat">pizza</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=L%27Industrie%20Pizzeria%20New%20York%20NYC" target="_blank" rel="noopener">L'Industrie Pizzeria</a> / <a href="https://www.google.com/maps/search/?api=1&amp;query=Mama%27s%20Too%20New%20York%20NYC" target="_blank" rel="noopener">Mama's Too</a></span></div>
+            <div class="food-row"><span class="food-cat">mexican</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Santo%20Taco%20New%20York%20NYC" target="_blank" rel="noopener">Santo Taco</a></span></div>
+            <div class="food-row"><span class="food-cat">tapas</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Tomi%C3%B1o%20Taberna%20Gallega%20New%20York%20NYC" target="_blank" rel="noopener">Tomiño Taberna Gallega</a> (so good)</span></div>
+            <div class="food-row"><span class="food-cat">thai</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Thai%20Diner%20New%20York%20NYC" target="_blank" rel="noopener">Thai Diner</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Chalong%20New%20York%20NYC" target="_blank" rel="noopener">Chalong</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Up%20Thai%20New%20York%20NYC" target="_blank" rel="noopener">Up Thai</a></span></div>
+            <div class="food-row"><span class="food-cat">korean</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Seoul%20Salon%20New%20York%20NYC" target="_blank" rel="noopener">Seoul Salon</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Cho%20Dang%20Gol%20New%20York%20NYC" target="_blank" rel="noopener">Cho Dang Gol</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=JuDam%20New%20York%20NYC" target="_blank" rel="noopener">JuDam</a></span></div>
+            <div class="food-row"><span class="food-cat">japanese</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Nonono%20New%20York%20NYC" target="_blank" rel="noopener">Nonono</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Koban%20New%20York%20NYC" target="_blank" rel="noopener">Koban</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Hanaya%20Omakase%20New%20York%20NYC" target="_blank" rel="noopener">Hanaya Omakase</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Kimura%20New%20York%20NYC" target="_blank" rel="noopener">Kimura</a></span></div>
+            <div class="food-row"><span class="food-cat">chinese/canto</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sichuan%20Mountain%20House%20New%20York%20NYC" target="_blank" rel="noopener">Sichuan Mountain House</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Pine%27s%20New%20York%20NYC" target="_blank" rel="noopener">Pine's</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Congee%20Village%20New%20York%20NYC" target="_blank" rel="noopener">Congee Village</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Mei%20Lai%20Wah%20New%20York%20NYC" target="_blank" rel="noopener">Mei Lai Wah</a> (pineapple char siu bao)</span></div>
+            <div class="food-row"><span class="food-cat">street food/halal</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Adel%27s%20New%20York%20NYC" target="_blank" rel="noopener">Adel's</a>, or <a href="https://www.google.com/maps/search/?api=1&amp;query=Halal%20Guys%20New%20York%20NYC" target="_blank" rel="noopener">Halal Guys</a> if <a href="https://www.google.com/maps/search/?api=1&amp;query=Adel%27s%20New%20York%20NYC" target="_blank" rel="noopener">Adel's</a> line is too long</span></div>
+            <div class="food-row"><span class="food-cat">bakery</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Cabra%20New%20York%20NYC" target="_blank" rel="noopener">La Cabra</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Bibble%20%26%20Sip%20New%20York%20NYC" target="_blank" rel="noopener">Bibble &amp; Sip</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Paloma%20Bakery%20New%20York%20NYC" target="_blank" rel="noopener">Paloma Bakery</a> / <a href="https://www.google.com/maps/search/?api=1&amp;query=Tall%20Poppy%20New%20York%20NYC" target="_blank" rel="noopener">Tall Poppy</a></span></div>
+            <div class="food-row"><span class="food-cat">froyo</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Myka%20New%20York%20NYC" target="_blank" rel="noopener">Myka</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Mimi%27s%20New%20York%20NYC" target="_blank" rel="noopener">Mimi's</a>, <a href="https://www.google.com/maps/search/?api=1&amp;query=Birdies%20New%20York%20NYC" target="_blank" rel="noopener">Birdies</a></span></div>
+            <div class="food-row"><span class="food-cat">gelato</span><span class="food-val"><a href="https://www.google.com/maps/search/?api=1&amp;query=Caffe%20Panna%20New%20York%20NYC" target="_blank" rel="noopener">Caffe Panna</a></span></div>
           </div>
         </div>
       </div>
@@ -109,17 +118,18 @@
 
 <footer class="site-footer" id="contact">
   <div class="footer-inner">
+    <a class="bria-signature" href="index.html" aria-label="Bria Han — home"><img src="assets/bria-wordmark.png" alt="bria"></a>
     <div class="footer-links">
       <a href="mailto:briahan12@gmail.com">email</a>
-      <a href="https://www.linkedin.com/in/jia-bria-h-29113a12a/" target="_blank" rel="noopener">linkedin ↗</a>
-      <a href="https://x.com/briwhoze" target="_blank" rel="noopener">x / twitter ↗</a>
-      <a href="https://xhslink.cn/m/ABX12x1BnRb" target="_blank" rel="noopener">rednote ↗</a>
+      <a href="https://www.instagram.com/briasbobashop/" target="_blank" rel="noopener">instagram</a>
+      <a href="https://www.linkedin.com/in/jia-bria-h-29113a12a/" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://x.com/briwhoze" target="_blank" rel="noopener">x / twitter</a>
+      <a href="https://xhslink.cn/m/ABX12x1BnRb" target="_blank" rel="noopener">rednote</a>
     </div>
-    <a class="footer-cta" href="mailto:briahan12@gmail.com">let's talk ✉</a>
   </div>
 </footer>
 
 <script src="js/main.js?v=1788313641"></script>
-<script src="js/life.js?v=1788404999"></script>
+<script src="js/life.js?v=food-maps"></script>
 </body>
 </html>

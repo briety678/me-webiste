@@ -6,21 +6,35 @@ const ROLES = [
     color: 'var(--stampc-pink)'
   },
   {
+    company: 'Oasis (a16z speedrun 006)',
+    logo: 'assets/logos/oasis.png',
+    website: 'https://joinoasis.com/',
+    color: 'var(--stampc-pink)',
+    shape: 'stamp--circle',
+    role: 'Founding GTM',
+    start: 'Oct 2026', end: 'Present',
+    purpose: 'GTM & integrated marketing',
+    endorsements: [
+      'Lead GTM and integrated marketing, driving product launches, paid ads, and UGC campaigns.',
+      'Drive growth through experiential B2B marketing, ABM, demand generation, and event marketing.'
+    ]
+  },
+  {
     company: 'Interface (YC S25)',
     logo: 'assets/logos/interface.png',
     color: 'var(--stampc-blue)',
     shape: 'stamp--hex',
     role: 'Head of Growth',
-    start: 'Jan 2026', end: 'Present',
-    purpose: 'NYC · AI visual simulation game (gaussian splatting + 3D rendering), sim-city style',
+    start: 'Jan 2026', end: 'Apr 2026',
+    purpose: 'NYC · AI visual simulation game (gaussian splatting + 3D rendering), sim city style',
     endorsements: [
       'Owned end-to-end marketing for an AI visual simulation game (gaussian splatting + 3D rendering), sim-city style',
       'Organized 2 AI community events in NYC; gave a presentation at Harvard XR Conference (1,000+ attendees)',
       'Built hiring-pipeline partnerships with NYC AI/tech communities (tech@NYU, NYC AI meetups)'
     ],
     caseStudy: {
-      problem: 'Interface needed to launch an AI visual simulation game (gaussian splatting + 3D rendering, sim-city style) in a crowded consumer AI space with zero brand awareness and no hiring pipeline.',
-      strategy: 'Lead with community and credibility — get the product in front of the right rooms before paid channels, and turn events into a recruiting funnel at the same time.',
+      problem: 'Interface needed to launch an AI visual simulation game (gaussian splatting + 3D rendering, sim city style) in a crowded consumer AI space with zero brand awareness and no hiring pipeline.',
+      strategy: 'Lead with community and credibility, get the product in front of the right rooms before paid channels, and turn events into a recruiting funnel at the same time.',
       execution: 'Ran 2 NYC AI community events, gave a presentation at Harvard XR Conference, and built direct partnerships with tech@NYU and NYC AI meetup organizers.',
       result: '1,000+ attendees reached, inbound interest driven via targeted PR, and a live hiring pipeline through local tech communities.'
     }
@@ -50,7 +64,7 @@ const ROLES = [
     logo: 'assets/logos/openmind.png',
     color: 'var(--stampc-green)',
     shape: 'stamp--tri',
-    role: 'Marketing Operations (Part-time)',
+    role: 'Marketing Operations (Part time)',
     start: 'Oct 2024', end: 'Jan 2025',
     purpose: 'Remote · Series A robotics',
     endorsements: [
@@ -78,19 +92,19 @@ const ROLES = [
       "Led content strategy for The Defiant's DYOR YouTube podcast series"
     ],
     caseStudy: {
-      problem: "IC3's flagship conference needed to grow attendance and industry credibility in a crowded crypto-events calendar.",
+      problem: "IC3's flagship conference needed to grow attendance and industry credibility in a crowded crypto events calendar.",
       strategy: 'Anchor the event with real partnerships and a content engine that built buzz months before the date.',
       execution: "Built 10+ partnerships including Ethereum Foundation and Chainlink, ran monthly newsletters and social content, and produced developer video content for The Defiant's DYOR podcast.",
-      result: "SBC'24 drew 1,400+ attendees, 1,067 newsletter signups, and 116K+ X impressions — and helped launch the inaugural IC3-Cornell Accelerator cohort."
+      result: "SBC'24 drew 1,400+ attendees, 1,067 newsletter signups, and 116K+ X impressions, and helped launch the inaugural IC3 Cornell Accelerator cohort."
     }
   },
   {
     company: 'Rimor Education',
     color: 'var(--stampc-blue)',
     shape: 'stamp--hex',
-    role: 'Co-founder & CEO',
+    role: 'Co founder & CEO',
     start: 'Nov 2021', end: 'Jan 2023',
-    purpose: 'Boston, MA · Harvard Innovation Labs–incubated EdTech',
+    purpose: 'Boston, MA · Harvard Innovation Labs to incubated EdTech',
     endorsements: [
       'Co-founded a Harvard Innovation Labs–incubated EdTech startup',
       'Owned growth strategy and on-the-ground execution end to end',
@@ -98,9 +112,9 @@ const ROLES = [
       'Founded the first consulting club at HGSE'
     ],
     caseStudy: {
-      problem: 'Founded from zero — no product, no users, no go-to-market playbook.',
+      problem: 'Founded from zero, no product, no users, no go to market playbook.',
       strategy: 'Ship a tutoring product fast, then grow through B2B partnerships instead of pure consumer acquisition.',
-      execution: 'Built and launched an online tutoring product inside Harvard Innovation Labs; ran growth strategy and day-to-day execution as co-founder.',
+      execution: 'Built and launched an online tutoring product inside Harvard Innovation Labs; ran growth strategy and day to day execution as co founder.',
       result: 'Launched the product, secured a B2B tutoring partnership in Korea, and founded the first consulting club at HGSE.'
     }
   },
@@ -118,8 +132,8 @@ const ROLES = [
     ],
     caseStudy: {
       problem: 'The trading desk needed a faster, more structured read on emerging digital assets.',
-      strategy: 'Build a repeatable evaluation framework instead of one-off research.',
-      execution: 'Delivered ongoing cryptocurrency evaluations and data-driven market intelligence as part of the first research intern cohort.',
+      strategy: 'Build a repeatable evaluation framework instead of one off research.',
+      execution: 'Delivered ongoing cryptocurrency evaluations and data driven market intelligence as part of the first research intern cohort.',
       result: 'Research directly informed internal trading strategy.'
     }
   },
@@ -130,7 +144,7 @@ const ROLES = [
     shape: 'stamp--rect',
     role: 'Strategy Consulting (Project Assistant / Intern)',
     start: 'Jul 2021', end: 'Nov 2021',
-    purpose: 'Shanghai, China · non-profit education & TMF/ERP research',
+    purpose: 'Shanghai, China · non profit education & TMF/ERP research',
     endorsements: [
       "McKinsey: analyzed 10+ NGO models and built a PESTEL framework for China's non-profit education sector",
       'Accenture: investigated 50+ TMF storage regulations and Sage 300 ERP modules for client DMS analysis'
@@ -192,7 +206,7 @@ function spreadHTML(r){
         <div class="pp-page-head"><span>VISAS</span><span>VISTOS</span></div>
 
         <div class="ink-stamp" style="--w:176px; --x:5%; --y:5%; --rot:-8deg; --ink:#b8362e; z-index:2"
-             data-detail="born here — the thread that runs through everything i care about, especially education">
+             data-detail="born here, the thread that runs through everything i care about, especially education">
           <svg viewBox="0 0 200 200" role="img" aria-label="China, born here"><g filter="url(#inkRough)" fill="none" stroke="currentColor">
             <circle cx="100" cy="100" r="94" stroke-width="4"/>
             <circle cx="100" cy="100" r="85" stroke-width="1.4"/>
@@ -218,7 +232,7 @@ function spreadHTML(r){
         </div>
 
         <div class="ink-stamp" style="--w:176px; --x:27%; --y:27%; --rot:5deg; --ink:#c2185b; z-index:4"
-             data-detail="Ed.M at Harvard — and where my first venture, an education startup, got its start">
+             data-detail="Ed.M at Harvard, and where my first venture, an education startup, got its start">
           <svg viewBox="0 0 200 200" role="img" aria-label="Cambridge, Harvard Ed.M"><g filter="url(#inkRough)" fill="none" stroke="currentColor">
             <polygon points="100,5 195,100 100,195 5,100" stroke-width="4"/>
             <polygon points="100,16 184,100 100,184 16,100" stroke-width="1.3"/>
@@ -253,7 +267,7 @@ function spreadHTML(r){
         </div>
 
         <div class="ink-stamp" style="--w:150px; --x:13%; --y:72%; --rot:-4deg; --ink:#3b7d4f; z-index:3"
-             data-detail="still practicing — send me your favorite k-dramas">
+             data-detail="still practicing, send me your favorite k-dramas">
           <svg viewBox="0 0 200 140" role="img" aria-label="Korean, learning"><g filter="url(#inkRough)" fill="none" stroke="currentColor">
             <polygon points="52,5 148,5 195,70 148,135 52,135 5,70" stroke-width="3.8"/>
             <polygon points="56,15 144,15 184,70 144,125 56,125 16,70" stroke-width="1.2"/>
@@ -336,12 +350,12 @@ function spreadHTML(r){
   if (r.isSkills){
     return `
       <div class="visa-page visa-page--stamp">
-        <div class="stamp ${r.shape} rot-2" style="--c:${r.color}">
+        <div class="career-mark" style="--c:${r.color}">
           <div class="stamp-icon">✦</div>
           <div class="stamp-title">SKILLS</div>
           <div class="stamp-sub">&amp; TOOLKIT</div>
         </div>
-        <div class="visa-company">${r.company}</div>
+        <div class="visa-company">${r.website ? `<a href="${r.website}" target="_blank" rel="noopener">${r.company}</a>` : r.company}</div>
       </div>
       <div class="visa-page visa-page--skills">
         <div class="label">${r.role}</div>
@@ -367,13 +381,13 @@ function spreadHTML(r){
       : `<div class="stamp-icon">✈</div>`;
   return `
     <div class="visa-page visa-page--stamp">
-      <div class="stamp ${r.shape} rot-2" style="--c:${r.color}">
+      <div class="career-mark" style="--c:${r.color}">
         ${logoHTML}
         <div class="stamp-title">${r.role}</div>
-        <div class="stamp-sub">ENTRY · ${r.start}</div>
+
       </div>
-      <div class="visa-company">${r.company}</div>
-      <div class="visa-dates">ENTRY ${r.start} &nbsp;·&nbsp; EXIT ${r.end}</div>
+      <div class="visa-company">${r.website ? `<a href="${r.website}" target="_blank" rel="noopener">${r.company}</a>` : r.company}</div>
+      <div class="visa-dates">${r.start} to ${r.end}</div>
     </div>
     <div class="visa-page visa-page--detail">
       <div class="label">purpose of visit</div>
@@ -382,7 +396,7 @@ function spreadHTML(r){
       <ul class="visa-endorsements">
         ${r.endorsements.map(e => `<li>${e}</li>`).join('')}
       </ul>
-      <button class="btn btn--accent case-toggle" id="caseToggle">view full case study ↓</button>
+      ${r.caseStudy ? `<button class="btn btn--accent case-toggle" id="caseToggle">view full case study</button>
       <div class="case-study" id="caseStudy">
         <div class="case-study-inner">
           <div class="case-block"><div class="label">problem</div><p>${r.caseStudy.problem}</p></div>
@@ -391,11 +405,12 @@ function spreadHTML(r){
           <div class="case-block"><div class="label">result</div><p>${r.caseStudy.result}</p></div>
         </div>
       </div>
+      ` : ''}
     </div>
   `;
 }
 
-// passport stamps — click to "press" the stamp and reveal a detail.
+// passport stamps, click to "press" the stamp and reveal a detail.
 // re-wired every render since the stamps are fresh DOM nodes each time
 // (same behavior that used to live on the about-me page's passport).
 let activeTip = null;
@@ -456,7 +471,7 @@ function renderSpread(){
     toggle.addEventListener('click', (e) => {
       caseOpen = !caseOpen;
       document.getElementById('caseStudy').classList.toggle('open', caseOpen);
-      e.target.textContent = caseOpen ? 'hide case study ↑' : 'view full case study ↓';
+      e.target.textContent = caseOpen ? 'hide case study' : 'view full case study';
     });
   }
 
@@ -467,7 +482,7 @@ function renderSpread(){
   renderStack();
 }
 
-// the rest of the book, peeking from behind the open spread — pages
+// the rest of the book, peeking from behind the open spread, pages
 // already read on the left, pages still ahead on the right. Click one
 // to jump straight to it, like fanning through a physical book.
 const stackLeftEl = document.getElementById('bookStackLeft');
@@ -618,7 +633,7 @@ const EDGE_ZONE = 0.14; // outer 14% of the spread reads as a "grab the corner" 
 stageEl.addEventListener('mousemove', (e) => {
   if (animating) return;
   const rect = stageEl.getBoundingClientRect();
-  const px = (e.clientX - rect.left) / rect.width;   // 0 (left) → 1 (right)
+  const px = (e.clientX - rect.left) / rect.width;   // 0 (left) 1 (right)
   const nearLeft = px < EDGE_ZONE && current > 0;
   const nearRight = px > 1 - EDGE_ZONE && current < ROLES.length - 1;
   stageEl.classList.toggle('at-left-edge', nearLeft);

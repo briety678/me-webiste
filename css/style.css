@@ -2,16 +2,14 @@
    PASSPORT PORTFOLIO — SHARED STYLES
    ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Caveat:wght@500;600;700&display=swap');
-
 :root{
-  --paper:        #ffffff;
-  --paper-dark:   #f2f2f2;
+  --paper:        #faf8f5;
+  --paper-dark:   #eee9e2;
   --paper-card:   #fefefe;
   --ink:          #111111;
   --ink-soft:     #444444;
-  --muted:        #888888;
-  --line:         #dddddd;
+  --muted:        #70665f;
+  --line:         #d9d2c9;
 
   --stamp-blue:   #000000;
   --stamp-green:  #000000;
@@ -31,10 +29,10 @@
   --radius-sm: 6px;
   --radius-md: 12px;
 
-  --font-display: 'Courier Prime', 'Courier New', Courier, monospace;
+  --font-display: 'Josefin Sans', sans-serif;
   --font-hand:    'Caveat', cursive;
-  --font-mono:    'Courier Prime', 'Courier New', Courier, monospace;
-  --font-body:    'Courier Prime', 'Courier New', Courier, monospace;
+  --font-mono:    'Josefin Sans', sans-serif;
+  --font-body:    'Josefin Sans', sans-serif;
 }
 
 *, *::before, *::after{ box-sizing: border-box; }
@@ -45,6 +43,10 @@ body{
   font-family: var(--font-body);
   color: var(--ink);
   background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 24% 28%, #5b413b11 0.5px, transparent 0.8px),
+    radial-gradient(circle at 72% 74%, #5b413b0a 0.5px, transparent 0.8px);
+  background-size: 5px 7px, 7px 5px;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -76,7 +78,7 @@ h1, h2, h3{ font-family: var(--font-display); margin: 0; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(255,255,255,0.88);
+  background: rgba(250,248,245,0.94);
   backdrop-filter: blur(6px);
   border-bottom: 1px dashed var(--line);
 }
@@ -291,10 +293,17 @@ section{ padding: 90px 0; }
   max-width: 1000px;
   margin: 0 auto;
 }
-.footer-links{ display:flex; gap: 20px; flex-wrap: wrap; }
+.footer-links{
+  display: flex;
+  align-items: baseline;
+  gap: 12px 22px;
+  flex-wrap: wrap;
+}
+.footer-links a{ flex: 0 0 auto; white-space: nowrap; }
 .footer-links a{
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--ink-soft);
   border-bottom: 1px solid transparent;
   transition: border-color .2s ease, color .2s ease;
@@ -357,4 +366,152 @@ section{ padding: 90px 0; }
 .visually-hidden{
   position:absolute; width:1px; height:1px; overflow:hidden;
   clip:rect(0 0 0 0); white-space:nowrap;
+}
+
+/* Reading text, stationery labels, and personal notes have distinct type roles. */
+.design-refined .logo,
+.design-refined .site-nav,
+.design-refined .site-footer{
+  font-family: var(--font-mono);
+}
+.design-refined .label{ font-family: var(--font-mono); }
+.bria-signature{
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.bria-signature img{
+  width: 28px;
+  height: 33px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transform: rotate(-9deg);
+}
+a:focus-visible, button:focus-visible{
+  outline: 2px solid #9b5976;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior: auto; }
+}
+
+.bria-signature img{ width: 34px; height: 40px; }
+.bria-signature:focus-visible{ outline-offset: 5px; }
+
+.site-nav .logo{ display: inline-flex; align-items: center; flex-shrink: 0; }
+.site-nav .bria-wordmark{
+  display: block;
+  width: 112px;
+  height: 40px;
+  object-fit: contain;
+}
+.bria-signature img{
+  display: block;
+  width: 96px;
+  height: 35px;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  transform: none;
+}
+@media (max-width: 600px){
+  .site-nav .bria-wordmark{ width: 95px; height: 34px; }
+}
+
+.site-nav .bria-header-mark{
+  width: 42px;
+  height: 48px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.site-nav .nav-links a{
+  font-size: 18px;
+  line-height: 1.4;
+}
+.site-nav .nav-toggle{ font-size: 18px; }
+@media (max-width: 600px){
+  .site-nav .bria-header-mark{ width: 36px; height: 42px; }
+}
+
+.site-nav .bria-header-silver{
+  display: block;
+  width: 48px;
+  height: 57px;
+  background: url('../assets/bria-header-cutout.png') center / contain no-repeat;
+  border-radius: 8px;
+}
+@media (max-width: 600px){
+  .site-nav .bria-header-silver{ width: 42px; height: 50px; }
+}
+
+.header-objects{
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: 26px;
+  margin-right: auto;
+  padding-right: 28px;
+  mix-blend-mode: multiply;
+}
+.header-object{
+  display: block;
+  flex: none;
+  background-repeat: no-repeat;
+  transition: transform .2s ease;
+}
+.header-polish{
+  width: 62px;
+  height: 40px;
+  background-image: url('../assets/header-polish.jpg');
+  background-size: 166% auto;
+  background-position: 50% 53%;
+  transform: rotate(-9deg);
+}
+.header-boba{
+  width: 31px;
+  height: 56px;
+  background-image: url('../assets/header-boba.jpg');
+  background-size: 369% auto;
+  background-position: 50% 50%;
+  transform: rotate(8deg);
+}
+.header-glasses{
+  width: 79px;
+  height: 30px;
+  background-image: url('../assets/header-glasses.jpg');
+  background-size: 132% auto;
+  background-position: 50% 51.5%;
+  transform: rotate(-8deg);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference){
+  .header-object:hover{ transform: translateY(-3px) rotate(0deg); }
+}
+@media (max-width: 1000px){
+  .header-objects{ gap: 10px; margin-left: 16px; padding-right: 18px; }
+  .header-polish{ width: 48px; height: 31px; }
+  .header-boba{ width: 25px; height: 45px; }
+  .header-glasses{ width: 60px; height: 23px; }
+}
+@media (max-width: 600px){
+  .header-objects{ gap: 10px; margin-left: 12px; padding-right: 10px; }
+  .header-polish{ width: 41px; height: 27px; }
+  .header-boba{ width: 22px; height: 39px; }
+  .header-glasses{ width: 51px; height: 20px; }
+}
+@media (prefers-reduced-motion: reduce){ .header-object{ transition: none; } }
+
+.footer-inner{
+  max-width: 960px;
+  justify-content: center;
+  gap: 24px 42px;
+  padding: 26px 24px;
+}
+.footer-links{ justify-content: center; gap: 12px 20px; }
+
+/* Use more of wide screens, with a consistent outer gutter. */
+@media (min-width: 861px){
+  .wrap, .nav-inner, .footer-inner{
+    width: 100%;
+    max-width: 1400px;
+    padding-inline: clamp(24px, 3vw, 48px);
+  }
 }

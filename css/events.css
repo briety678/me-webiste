@@ -107,3 +107,47 @@
   color: var(--muted);
   letter-spacing: .03em;
 }
+
+/* Consistent square frames preserve full artwork without stretching or cropping. */
+.rc-face{
+  top: 50%;
+  bottom: auto;
+  height: var(--event-size, 310px);
+  margin-top: calc(var(--event-size, 310px) / -2);
+  border-radius: 12px;
+  border: 1px solid #d5cec6;
+  background-color: #eee9e2;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.round-carousel-wrap{ max-width: 1200px; }
+.round-carousel{ height: 440px; }
+.rc-caption{ margin-top: 12px; min-height: 140px; }
+.rc-caption .event-name{
+  font-size: clamp(23px, 2.5vw, 28px);
+  line-height: 1.25;
+  max-width: 760px;
+  margin: 12px auto 0;
+}
+.rc-caption .event-loc{ font-size: 15px; }
+.rc-caption .event-type{ font-size: 13px; padding: 4px 11px; }
+.rc-caption .event-note{ font-size: 16px; line-height: 1.5; max-width: 650px; }
+.rc-caption .event-links a{ font-size: 15px; }
+@media (max-width: 600px){
+  .round-carousel{ height: 350px; }
+  .rc-caption .event-name{ font-size: 23px; }
+  .rc-caption .event-note{ font-size: 15px; }
+}
+
+.rc-caption .event-name{ font-size: clamp(25px, 2.7vw, 30px); line-height: 1.25; }
+.rc-caption .event-loc{ font-size: 16px; }
+.rc-caption .event-type{ font-size: 14px; }
+.rc-caption .event-note{ font-size: 17px; line-height: 1.5; }
+.rc-caption .event-links a{ font-size: 16px; }
+@media (max-width: 600px){
+  .rc-caption .event-name{ font-size: 24px; }
+  .rc-caption .event-loc, .rc-caption .event-note{ font-size: 16px; }
+  .rc-caption .event-type, .rc-caption .event-links a{ font-size: 14px; }
+}

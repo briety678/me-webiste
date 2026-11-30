@@ -19,7 +19,7 @@ function initProjectFolder(el){
   function toggleCase(open){
     if (!caseEl) return;
     caseEl.classList.toggle('open', open);
-    if (linkBtn) linkBtn.textContent = open ? 'hide the case study ↑' : 'read the case study →';
+    if (linkBtn) linkBtn.textContent = open ? 'hide the case study' : 'read the case study';
   }
 
   if (!window.gsap || reduceMotion){
