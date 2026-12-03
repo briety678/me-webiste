@@ -175,7 +175,6 @@ const ROLES = [
 ];
 
 let current = 0;
-let caseOpen = false;
 let animating = false;
 
 const stageEl = document.getElementById('bookStage');
@@ -396,16 +395,7 @@ function spreadHTML(r){
       <ul class="visa-endorsements">
         ${r.endorsements.map(e => `<li>${e}</li>`).join('')}
       </ul>
-      ${r.caseStudy ? `<button class="btn btn--accent case-toggle" id="caseToggle">view full case study</button>
-      <div class="case-study" id="caseStudy">
-        <div class="case-study-inner">
-          <div class="case-block"><div class="label">problem</div><p>${r.caseStudy.problem}</p></div>
-          <div class="case-block"><div class="label">strategy</div><p>${r.caseStudy.strategy}</p></div>
-          <div class="case-block"><div class="label">execution</div><p>${r.caseStudy.execution}</p></div>
-          <div class="case-block"><div class="label">result</div><p>${r.caseStudy.result}</p></div>
-        </div>
-      </div>
-      ` : ''}
+
     </div>
   `;
 }
@@ -461,19 +451,9 @@ window.addEventListener('scroll', closeStampTip, { passive: true });
 
 function renderSpread(){
   const r = ROLES[current];
-  caseOpen = false;
   spreadEl.innerHTML = spreadHTML(r);
   spreadEl.classList.toggle('is-passport-page', !!r.isPassportBio);
   wireStampDetails(spreadEl);
-
-  const toggle = document.getElementById('caseToggle');
-  if (toggle){
-    toggle.addEventListener('click', (e) => {
-      caseOpen = !caseOpen;
-      document.getElementById('caseStudy').classList.toggle('open', caseOpen);
-      e.target.textContent = caseOpen ? 'hide case study' : 'view full case study';
-    });
-  }
 
   progressEl.textContent = `${current + 1} / ${ROLES.length}`;
   prevBtn.disabled = current === 0;
@@ -582,12 +562,13 @@ async function goTo(index, direction){
 
     const stageBounds = stageEl.getBoundingClientRect();
     const pageBounds = oldPage.getBoundingClientRect();
+    const bookScale = Number(document.querySelector('.visa-book').dataset.scale || 1);
     for (const layer of [sheet, revealed]){
       Object.assign(layer.style, {
-        left: `${pageBounds.left - stageBounds.left}px`,
-        top: `${pageBounds.top - stageBounds.top}px`,
-        width: `${pageBounds.width}px`,
-        height: `${pageBounds.height}px`
+        left: `${(pageBounds.left - stageBounds.left) / bookScale}px`,
+        top: `${(pageBounds.top - stageBounds.top) / bookScale}px`,
+        width: `${pageBounds.width / bookScale}px`,
+        height: `${pageBounds.height / bookScale}px`
       });
     }
 

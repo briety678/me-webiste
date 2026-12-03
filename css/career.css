@@ -661,3 +661,12 @@
   letter-spacing: 0;
   text-transform: none;
 }
+
+.visa-book{ margin-inline: auto; }
+@media (min-width: 761px){
+  .visa-header{ margin-bottom: 20px; }
+  .visa-header h1{ margin-bottom: 12px; }
+  .visa-toc{ margin-bottom: 24px; }
+  .visa-progress{ margin-top: 12px; }
+  .visa-page--passport-id{ overflow-y: auto; }
+}
