@@ -552,45 +552,61 @@ async function goTo(index, direction){
     const destination = document.createElement('div');
     destination.innerHTML = spreadHTML(ROLES[index]);
 
-    const front = makePageFace(oldPage, 'front', ROLES[current].isPassportBio);
-    const back = makePageFace(destination.children[restingSide], 'back', ROLES[index].isPassportBio);
-    const revealed = makePageFace(destination.children[movingSide], 'revealed', ROLES[index].isPassportBio);
-    const sheet = document.createElement('div');
-    sheet.className = 'turn-sheet';
-    sheet.style.transformOrigin = forward ? 'left center' : 'right center';
-    sheet.append(front, back);
-
+    // Each narrow strip has its own tangent on the bending paper surface.
+    const bounds = oldPage.getBoundingClientRect();
     const stageBounds = stageEl.getBoundingClientRect();
-    const pageBounds = oldPage.getBoundingClientRect();
-    const bookScale = Number(document.querySelector('.visa-book').dataset.scale || 1);
-    for (const layer of [sheet, revealed]){
-      Object.assign(layer.style, {
-        left: `${(pageBounds.left - stageBounds.left) / bookScale}px`,
-        top: `${(pageBounds.top - stageBounds.top) / bookScale}px`,
-        width: `${pageBounds.width / bookScale}px`,
-        height: `${pageBounds.height / bookScale}px`
-      });
+    const width = bounds.width, height = bounds.height;
+    const count = 48, step = width / count;
+    const hinge = forward ? bounds.left-stageBounds.left : bounds.right-stageBounds.left;
+    const top = bounds.top-stageBounds.top;
+    const revealed = makePageFace(destination.children[movingSide], 'revealed', ROLES[index].isPassportBio);
+    Object.assign(revealed.style, {left: `${bounds.left-stageBounds.left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`});
+    stageEl.append(revealed);
+    overlays.push(revealed);
+    const mesh = document.createElement('div');
+    mesh.className = 'paper-mesh';
+    stageEl.append(mesh); overlays.push(mesh);
+    const strips = [];
+    for(let i=0;i<count;i++){
+      const strip = document.createElement('div'); strip.className='paper-strip';
+      Object.assign(strip.style,{width:`${step+.7}px`,height:`${height}px`,top:`${top}px`,left:`${hinge}px`});
+      const frontWindow=document.createElement('div'); frontWindow.className='paper-window paper-window-front';
+      const backWindow=document.createElement('div'); backWindow.className='paper-window paper-window-back';
+      const front=makePageFace(oldPage,'front',ROLES[current].isPassportBio);
+      const back=makePageFace(destination.children[restingSide],'back',ROLES[index].isPassportBio);
+      const sample=forward ? i*step : width-(i+1)*step;
+      Object.assign(front.style,{width:`${width}px`,height:`${height}px`,left:`${-sample}px`,top:'0',transform:'none'});
+      Object.assign(back.style,{width:`${width}px`,height:`${height}px`,left:`${-(width-sample-step)}px`,top:'0',transform:'none'});
+      frontWindow.append(front);backWindow.append(back);strip.append(frontWindow,backWindow);
+      const shade=document.createElement('div');shade.className='paper-strip-shade';strip.append(shade);
+      mesh.append(strip); strips.push({strip,shade,front,frontWindow,backWindow});
+      front.scrollTop=oldPage.scrollTop;
     }
-
-    overlays.push(revealed, sheet);
-    stageEl.append(...overlays);
-    front.scrollTop = oldPage.scrollTop;
-
-    const angle = forward ? -1 : 1;
-    const turn = sheet.animate([
-      { transform: 'rotateY(0deg)' },
-      { transform: `rotateY(${angle * 90}deg) skewY(${angle * -2}deg)`, offset: .52 },
-      { transform: `rotateY(${angle * 180}deg)` }
-    ], { duration: 650, easing: 'cubic-bezier(.42, 0, .25, 1)', fill: 'forwards' });
-
-    for (const face of [front, back]){
-      const shade = document.createElement('span');
-      shade.className = 'turn-shade';
-      face.append(shade);
-      shade.animate([{ opacity: 0 }, { opacity: .27 }, { opacity: 0 }], { duration: 650 });
-    }
-
-    await turn.finished;
+    await new Promise(resolve=>{
+      let start;
+      function frame(time){
+        if(start===undefined)start=time;
+        const t=Math.min(1,(time-start)/1250);
+        const progress=t*t*(3-2*t);
+        const bend=Math.sin(Math.PI*progress)*.62;
+        let x=0,z=0;
+        for(let i=0;i<count;i++){
+          const u=(i+.5)/count;
+          const angle=Math.PI*progress-bend*Math.sin(Math.PI*u);
+          const sign=forward?1:-1;
+          strips[i].frontWindow.style.visibility=angle<Math.PI/2?'visible':'hidden';
+          strips[i].backWindow.style.visibility=angle>=Math.PI/2?'visible':'hidden';
+          strips[i].strip.style.transform=`translate3d(${sign*x}px,0,${z}px) rotateY(${sign*-angle}rad)`;
+          strips[i].strip.style.transformOrigin=forward?'left center':'right center';
+          // Reverse direction starts each strip at its outer right edge.
+          strips[i].strip.style.marginLeft=forward?'0':`${-step}px`;
+          strips[i].strip.style.filter=`brightness(${1-Math.abs(Math.sin(angle))*.13})`;
+          x+=step*Math.cos(angle);z+=step*Math.sin(angle);
+        }
+        if(t<1)requestAnimationFrame(frame);else resolve();
+      }
+      requestAnimationFrame(frame);
+    });
     showDestination();
   } catch (error) {
     if (error.name !== 'AbortError') throw error;
