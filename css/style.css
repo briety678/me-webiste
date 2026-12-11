@@ -29,10 +29,10 @@
   --radius-sm: 6px;
   --radius-md: 12px;
 
-  --font-display: 'Josefin Sans', sans-serif;
+  --font-display: 'Google Sans Flex', sans-serif;
   --font-hand:    'Caveat', cursive;
-  --font-mono:    'Josefin Sans', sans-serif;
-  --font-body:    'Josefin Sans', sans-serif;
+  --font-mono:    'Google Sans Flex', sans-serif;
+  --font-body:    'Google Sans Flex', sans-serif;
 }
 
 *, *::before, *::after{ box-sizing: border-box; }

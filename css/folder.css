@@ -7,7 +7,7 @@
    ===================================================================== */
 
 :root{
-  --font-folder-display: 'Josefin Sans', sans-serif;
+  --font-folder-display: 'Google Sans Flex', sans-serif;
 
   /* pulled from the site's own palette (--stampc-babyblue / --stampc-pink
      in style.css) rather than a separate set — same two families the rest

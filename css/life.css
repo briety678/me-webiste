@@ -316,3 +316,18 @@ body.food-dialog-open{ overflow: hidden; }
   animation: none;
   cursor: grabbing;
 }
+
+/* Font trial: expressive greeting with clean, readable photo captions. */
+.about-hero h1{
+  font-family: var(--font-hand);
+  font-style: italic;
+  font-weight: 600;
+}
+.polaroid-caption,
+#foodTrigger .polaroid-caption{
+  font-family: 'Google Sans Flex', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.4;
+}
